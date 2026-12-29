@@ -1,0 +1,20 @@
+{
+  "name": "arabic-text-toolkit",
+  "version": "0.1.0",
+  "description": "تنظيف وتوحيد النص العربي للبحث: تشكيل، تطويل، همزات، تاء مربوطة، أرقام هندية، slugify، وكلمات وقف.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["arabic", "normalization", "search", "tashkeel", "slugify", "stopwords", "nlp", "typescript", "عربي"],
+  "engines": { "node": ">=18" },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "demo": "node scripts/build-demo.mjs"
+  },
+  "devDependencies": { "esbuild": "^0.24.2", "typescript": "^5.7.2", "vitest": "^3.0.0", "@types/node": "^22.10.2" }
+}
