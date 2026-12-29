@@ -4,17 +4,55 @@
   "description": "تنظيف وتوحيد النص العربي للبحث: تشكيل، تطويل، همزات، تاء مربوطة، أرقام هندية، slugify، وكلمات وقف.",
   "type": "module",
   "license": "MIT",
-  "keywords": ["arabic", "normalization", "search", "tashkeel", "slugify", "stopwords", "nlp", "typescript", "عربي"],
-  "engines": { "node": ">=18" },
+  "keywords": [
+    "arabic",
+    "normalization",
+    "search",
+    "tashkeel",
+    "slugify",
+    "stopwords",
+    "nlp",
+    "typescript",
+    "عربي"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
-  "files": ["dist", "README.md", "LICENSE"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "demo": "node scripts/build-demo.mjs"
+    "demo": "node scripts/build-demo.mjs",
+    "prepublishOnly": "npm run build"
   },
-  "devDependencies": { "esbuild": "^0.24.2", "typescript": "^5.7.2", "vitest": "^3.0.0", "@types/node": "^22.10.2" }
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.0",
+    "@types/node": "^22.10.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shekoom484-bit/arabic-text-toolkit.git"
+  },
+  "homepage": "https://shekoom484-bit.github.io/arabic-text-toolkit/",
+  "bugs": {
+    "url": "https://github.com/shekoom484-bit/arabic-text-toolkit/issues"
+  }
 }

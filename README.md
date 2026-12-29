@@ -22,7 +22,7 @@
 npm install arabic-text-toolkit
 ```
 
-> الحزمة جاهزة للنشر على npm، لكنها لم تُنشر بعد. للتجربة من المستودع: `npm install && npm run build`.
+> منشورة على npm: https://www.npmjs.com/package/arabic-text-toolkit
 
 ## الاستخدام
 
