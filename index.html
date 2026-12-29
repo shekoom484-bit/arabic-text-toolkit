@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>تنظيف النص العربي — أدوات البحث والـ slug</title>
+    <meta name="description" content="أداة مجانية لتنظيف النص العربي: إزالة التشكيل والتطويل، توحيد الهمزات والتاء المربوطة، تحويل الأرقام الهندية، slug عربي، وكلمات الوقف." />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23155e75'/%3E%3Ctext x='16' y='23' font-size='17' text-anchor='middle' fill='white'%3E%D8%B9%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>تنظيف النص العربي</h1>
+      <p class="muted">
+        البحث عن «الأسئلة» لازم يلاقي «اسئله» و«الاسئلة». الأداة دي بتوريك بالظبط إيه اللي بيتغير قبل المطابقة.
+      </p>
+    </header>
+
+    <main>
+      <section class="card">
+        <label>النص
+          <textarea id="input" rows="4">ما هي أفضل طريقة لتعلم البرمجة؟ الأسئلةُ المتكرّرة عن الإصدار ٢٠٢٦ مكتوبة في الدليل.</textarea>
+        </label>
+        <div class="options">
+          <label class="check"><input type="checkbox" id="taMarbuta" checked /> ة ← ه</label>
+          <label class="check"><input type="checkbox" id="hamza" checked /> ئ ؤ ← ي و</label>
+          <label class="check"><input type="checkbox" id="punctuation" checked /> حذف الترقيم العربي</label>
+        </div>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h2>بعد التنظيف</h2>
+          <p id="normalized" class="out"></p>
+        </div>
+        <div class="card">
+          <h2>مفتاح البحث (بدون كلمات وقف)</h2>
+          <p id="key" class="out"></p>
+          <p id="count" class="muted small"></p>
+        </div>
+        <div class="card">
+          <h2>Slug</h2>
+          <p id="slug" class="out mono" dir="ltr"></p>
+        </div>
+        <div class="card">
+          <h2>الأرقام</h2>
+          <p id="digits" class="out mono" dir="ltr"></p>
+          <p class="muted small">الهندية ← اللاتينية</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>الكلمات بعد إزالة الوقف</h2>
+        <div id="tokens" class="tokens"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>
+        <a href="https://github.com/shekoom484-bit/arabic-text-toolkit">الكود على GitHub</a> · مكتبة TypeScript بنفس الدوال،
+        مع ١٧ اختباراً. كل شيء يحدث في المتصفح.
+      </p>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

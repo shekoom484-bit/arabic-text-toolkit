@@ -1,0 +1,46 @@
+:root {
+  --bg: #071318;
+  --panel: #0d2028;
+  --panel-2: #122b35;
+  --line: #1d3f4c;
+  --text: #e6f2f6;
+  --muted: #8fb0bd;
+  --accent: #38bdf8;
+  --accent-2: #0ea5e9;
+  font-family: "Segoe UI", "Cairo", "Noto Kufi Arabic", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0; padding: 30px 20px;
+  background: radial-gradient(900px 420px at 85% -10%, #0d3644 0%, var(--bg) 62%);
+  color: var(--text); min-height: 100vh;
+}
+.top { max-width: 900px; margin: 0 auto 20px; }
+h1 { margin: 0; font-size: 29px; letter-spacing: -0.5px; }
+.top p { margin: 8px 0 0; line-height: 1.7; font-size: 14.5px; }
+h2 { margin: 0 0 10px; font-size: 14px; color: var(--muted); font-weight: 600; }
+.muted { color: var(--muted); }
+.small { font-size: 12px; }
+main { max-width: 900px; margin: 0 auto; display: grid; gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+label { display: grid; gap: 6px; font-size: 12.5px; color: var(--muted); }
+textarea {
+  font: inherit; font-size: 16px; line-height: 1.9; color: var(--text); background: var(--panel-2);
+  border: 1px solid var(--line); border-radius: 12px; padding: 12px; width: 100%; resize: vertical;
+}
+textarea:focus { outline: 2px solid var(--accent-2); outline-offset: 1px; }
+.options { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 12px; }
+.check { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text); }
+.check input { accent-color: var(--accent-2); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.out { margin: 0; font-size: 15.5px; line-height: 1.9; word-break: break-word; }
+.mono { font-family: ui-monospace, Menlo, monospace; font-size: 13px; color: var(--accent); }
+.tokens { display: flex; flex-wrap: wrap; gap: 6px; }
+.token { background: var(--panel-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; font-size: 13px; }
+.foot { max-width: 900px; margin: 20px auto 0; color: var(--muted); font-size: 12.5px; }
+.foot a { color: var(--accent); }
+@media (max-width: 760px) {
+  body { padding: 18px 14px; }
+  .grid { grid-template-columns: 1fr; }
+}
