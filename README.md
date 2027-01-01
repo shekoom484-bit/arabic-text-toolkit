@@ -1,3 +1,5 @@
+[![CI](https://github.com/shekoom484-bit/arabic-text-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/shekoom484-bit/arabic-text-toolkit/actions/workflows/ci.yml)
+
 # arabic-text-toolkit — تنظيف النص العربي للبحث
 
 **English summary:** Normalise Arabic text so search actually works: strip the diacritics and tatweel, unify the alef/ya/ta-marbuta/hamza forms, turn Arabic-Indic and Persian digits into Latin, build an Arabic-friendly slug, tokenise, and drop stop words. «الأسئلة» and «اسئله» and «الاسئلة» collapse to one key. No dependencies, TypeScript, 17 tests, plus a browser playground that shows every step.
